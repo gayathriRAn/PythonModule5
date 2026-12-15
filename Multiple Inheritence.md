@@ -56,5 +56,4 @@ Enter second number: 5
 Summation: 25.0
 Subtraction: 15.0
 Division: 4.0
-How Multiple Inherit
 ```
