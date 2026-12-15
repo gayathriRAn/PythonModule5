@@ -32,5 +32,72 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 
 ## Program
 Add code here
+```
+class Details:
+    def getName(self):
+        self.name = input("Enter name: ")
+
+    def getAge(self):
+        self.age = input("Enter age: ")
+
+
+class Employee(Details):
+    def getEmployeeDetails(self):
+        self.getName()
+        self.getAge()
+        self.employee_id = input("Enter employee ID: ")
+        self.department = input("Enter department: ")
+
+    def displayEmployeeDetails(self):
+        print("\n--- Employee Details ---")
+        print(f"Name: {self.name}")
+        print(f"Age: {self.age}")
+        print(f"Employee ID: {self.employee_id}")
+        print(f"Department: {self.department}")
+
+
+class Patient(Details):
+    def getPatientDetails(self):
+        self.getName()
+        self.getAge()
+        self.patient_id = input("Enter patient ID: ")
+        self.disease = input("Enter disease: ")
+
+    def displayPatientDetails(self):
+        print("\n--- Patient Details ---")
+        print(f"Name: {self.name}")
+        print(f"Age: {self.age}")
+        print(f"Patient ID: {self.patient_id}")
+        print(f"Disease: {self.disease}")
+
+emp = Employee()
+emp.getEmployeeDetails()
+
+pat = Patient()
+pat.getPatientDetails()
+
+emp.displayEmployeeDetails()
+pat.displayPatientDetails()
+```
 ## Sample Output
+```
+Enter name: Kavya
+Enter age: 28
+Enter employee ID: EMP104
+Enter department: Engineering
+Enter name: Rohan
+Enter age: 42
+Enter patient ID: PAT309
+Enter disease: Seasonal Flu
+
+Name: Kavya
+Age: 28
+Employee ID: EMP104
+Department: Engineering
+
+Name: Rohan
+Age: 42
+Patient ID: PAT309
+Disease: Seasonal Flu
+```
 
