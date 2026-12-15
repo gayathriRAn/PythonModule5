@@ -22,8 +22,25 @@ The program defines a class `Demo` with:
    - Delete the object using the `del` keyword.
 ## Program
 Add code Here
-
+```
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+    def __del__(self):
+        print("Object is being destroyed")
+obj = Demo()
+del obj
+```
 ## 🧪 Output
+```
+Alive
+Object is being destroyed
+```
 
 ## Result
+```
+__init__ (Constructor): Runs automatically when Demo() is instantiated, sets self.status to "Alive", and prints "Alive".
 
+__del__ (Destructor): Runs when the object's reference count drops to zero—triggered immediately here by del obj since obj is the only reference to that instance.
+```
