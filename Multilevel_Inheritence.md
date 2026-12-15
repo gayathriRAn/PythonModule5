@@ -68,7 +68,6 @@ Enter name: Ananya
 Enter age: 21
 Enter location: Chennai
 
---- Person Details ---
 Name: Ananya
 Age: 21
 Location: Chennai
