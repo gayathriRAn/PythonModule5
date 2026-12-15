@@ -25,5 +25,36 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 
 ## 💻 Program 
 Add code here
-## Output Example
+```
+class Calculation1:
+    def Summation(self, a, b):
+        return a + b
+class Calculation2:
+    def Subtraction(self, a, b):
+        return a - b
+class Derived(Calculation1, Calculation2):
+    def Division(self, a, b):
+        if b == 0:
+            return "Error: Division by zero is not allowed"
+        return a / b
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+calc = Derived()
+sum_result = calc.Summation(num1, num2)
+sub_result = calc.Subtraction(num1, num2)
+div_result = calc.Division(num1, num2)
+print(f"\nSummation: {sum_result}")
+print(f"Subtraction: {sub_result}")
+print(f"Division: {div_result}")
+```
 
+## Output Example
+```
+Enter first number: 20
+Enter second number: 5
+
+Summation: 25.0
+Subtraction: 15.0
+Division: 4.0
+How Multiple Inherit
+```
